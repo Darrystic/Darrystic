@@ -1,16 +1,20 @@
-## Hi there 👋
+# Oluwaseyi Olofintila
 
-<!--
-**Darrystic/Darrystic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business analyst and data science intern at DataraFlow. Python, SQL, BigQuery. Weekly published data projects. Remote (UTC+1).
 
-Here are some ideas to get you started:
+## Proof
+- DataraFlow Cohort 2.0: Week 12 take-home 30/30, Distinction; weekly projects published on Medium
+- Preliminary Uniswap study: 1,912,100 new wallets, 5.8% returned in days 31 to 90
+- B.Eng. Computer Engineering, FUOYE, 2025, Second Class Upper with honours
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- [retail-data-platform](https://github.com/Darrystic/retail-data-platform) — PostgreSQL to warehouse ELT pipeline with Python and dbt: incremental loads, watermarking, idempotent upserts, star schema
+- [dataraflow-data-projects](https://github.com/Darrystic/dataraflow-data-projects) — weekly Python and SQL projects with published write-ups
+- [uniswap-wallet-retention](https://github.com/Darrystic/uniswap-wallet-retention) — BigQuery retention study, preliminary findings and limitations
+- [SDG13_ClimatePredictor](https://github.com/Darrystic/SDG13_ClimatePredictor) — temperature anomaly regression on NASA GISTEMP data, Streamlit app
+
+## Skills
+Python · Pandas · SQL · Excel · BigQuery · data cleaning · visualisation · requirements and stakeholder communication · DeFi research
+
+## Links
+[LinkedIn](https://www.linkedin.com/in/darrystic) · [Medium](https://medium.com/@oluwaseyiolofintila) · olofintilaoluwaseyi@gmail.com
