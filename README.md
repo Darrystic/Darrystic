@@ -5,7 +5,6 @@ Business analyst and data science intern at DataraFlow. Python, SQL, BigQuery. W
 ## Proof of Work
 Selected projects, community operations, research and published writing: https://sites.google.com/view/darrystic-proof-of-work
 
-## Proof
 - DataraFlow Cohort 2.0: Week 12 take-home 30/30, Distinction; weekly projects published on Medium
 - Preliminary Uniswap study: 1,912,100 new wallets, 5.8% returned in days 31 to 90
 - B.Eng. Computer Engineering, FUOYE, 2025, Second Class Upper with honours
