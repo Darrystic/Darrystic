@@ -16,5 +16,8 @@ Business analyst and data science intern at DataraFlow. Python, SQL, BigQuery. W
 ## Skills
 Python · Pandas · SQL · Excel · BigQuery · data cleaning · visualisation · requirements and stakeholder communication · DeFi research
 
+## Certifications
+- Nebiant Certified Business Analyst (NCBA) — Nebiant Analytics, completed May 2026. Business Analysis programme covering Excel, Power BI, SQL, requirements engineering, gap analysis, process mapping, Jira and Azure DevOps.
+
 ## Links
 [LinkedIn](https://www.linkedin.com/in/darrystic) · [Medium](https://medium.com/@oluwaseyiolofintila) · olofintilaoluwaseyi@gmail.com
